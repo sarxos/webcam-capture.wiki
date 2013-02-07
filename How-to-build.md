@@ -2,13 +2,19 @@
 
 Below is a simple instruction of how to build Webcam Capture project.
 
+# Prerequisites
+
+Below points are required to build Webcam Capture project:
+
+* Git installed and available in $PATH,
+* Maven installed and available in $PATH,
+
 ### Checkout The Code
 
-Checkout code from Github repository:
+Clone Webcam Capture Github repository:
 
 ```
-$ mkdir projects
-$ git://github.com/sarxos/webcam-capture.git
+$ git clone git://github.com/sarxos/webcam-capture.git
 $ cd webcam-capture
 ```
 
@@ -18,7 +24,7 @@ $ cd webcam-capture
 $ mvn clean install
 ```
 
-If you need JARs only (without ZIP files), ignore next point.
+Ignore next point if you need JARs only (without ZIP files).
 
 ### Build ZIPs
 
@@ -40,3 +46,4 @@ And ZIP will be:
 webcam-capture/webcam-capture/target/webcam-capture-[version]-SNAPSHOT-dist.zip
 ```
 
+Same for example projects.
