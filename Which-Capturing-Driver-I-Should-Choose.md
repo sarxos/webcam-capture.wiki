@@ -9,7 +9,7 @@ Below you can find some technical details on the capturing drivers. Those inform
 * Support Linux 32-bit: **yes**
 * Support Linux 64-bit: **yes**
 * Support Linux 32-bit ARM armel: **yes**
-* Support Linux 32-bit ARM armhf: **no(need to build the OpenIMAJGrabber.so yourself(check out,make it on pi))**
+* Support Linux 32-bit ARM armhf: **no((next release)need to build the OpenIMAJGrabber.so yourself(check out,make it on pi))**
 * Support Mac OS: **yes**
 * Image acquisition speed:
   * Windows: **as fast as camera can serve**
