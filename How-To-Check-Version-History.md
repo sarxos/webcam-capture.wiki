@@ -1,0 +1,24 @@
+Sometimes it very important to check what changes has been a incorporated in particular version. For Webcam Capture project there are two ways do do that.
+
+### The Easy Way
+
+Use milestones view:
+
+* [What has been done in closed releases](https://github.com/sarxos/webcam-capture/issues/milestones?state=closed)
+* [What is planned for next releases](https://github.com/sarxos/webcam-capture/issues/milestones?state=open&with_issues=yes)
+
+_(don't forget to clear milestones filter to go back to normal issues view)_
+
+### The Hard Way
+
+Use ```gitk``` tool in cloned repository:
+
+```
+$ git clone git://github.com/sarxos/webcam-capture.git
+$ cd webcam-capture
+$ gitk --all
+```
+
+### ZIP Assembly
+
+There is also ```CHANGELOG.htm``` file in ZIP assembly available for each release. The ZIP files can be downloaded from [my private repository](http://repo.sarxos.pl/maven2/index.php?dir=com%2Fgithub%2Fsarxos%2Fwebcam-capture%2F).
