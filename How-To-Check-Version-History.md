@@ -35,3 +35,12 @@ Sure, please see all changes listed for specific release:
 * [v0.3.4](https://github.com/sarxos/webcam-capture/wiki/Changelog-For-v0.3.4)
 * [v0.3.3](https://github.com/sarxos/webcam-capture/wiki/Changelog-For-v0.3.3)
 * [v0.3.2](https://github.com/sarxos/webcam-capture/wiki/Changelog-For-v0.3.2)
+* _(everything earlier is like a dinosaurs, pretty damn old)_
+
+Just for my memory - to generate log for each release (replace _version-tag_ with specific versions):
+
+```plain
+$ git log \
+  [version-tag]..[version-tag] --first-parent \
+  --pretty=format:"* [%h](https://github.com/sarxos/webcam-capture/commit/%h) by %an at %ad - %s"
+```
