@@ -27,4 +27,6 @@ There is also ```CHANGELOG.htm``` file in ZIP assembly available for each releas
 
 Sure, please see all changes listed for specific release:
 
-* [v0.3.9](http://www.puturlhere-blabla.com)
+* [v0.3.9](https://github.com/sarxos/webcam-capture/wiki/Changelog-For-v0.3.9)
+* [v0.3.8](https://github.com/sarxos/webcam-capture/wiki/Changelog-For-v0.3.8)
+* [v0.3.7](https://github.com/sarxos/webcam-capture/wiki/Changelog-For-v0.3.7)
