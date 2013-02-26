@@ -22,3 +22,9 @@ $ gitk --all
 ### ZIP Assembly
 
 There is also ```CHANGELOG.htm``` file in ZIP assembly available for each release. The ZIP files can be downloaded from [my private repository](http://repo.sarxos.pl/maven2/index.php?dir=com%2Fgithub%2Fsarxos%2Fwebcam-capture%2F).
+
+### That Sucks, I Need Some Listing!
+
+Sure, please see all changes listed for specific release:
+
+* [v0.3.9](http://www.puturlhere-blabla.com)
