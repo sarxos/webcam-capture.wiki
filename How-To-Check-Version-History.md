@@ -4,7 +4,7 @@ Sometimes it very important to check what changes has been a incorporated in par
 
 Use milestones view:
 
-* [What has been done in closed releases](https://github.com/sarxos/webcam-capture/issues/milestones?state=closed)
+* [What has been done in existing releases](https://github.com/sarxos/webcam-capture/issues/milestones?state=closed)
 * [What is planned for next releases](https://github.com/sarxos/webcam-capture/issues/milestones?state=open&with_issues=yes)
 
 _(don't forget to clear milestones filter to go back to normal issues view)_
