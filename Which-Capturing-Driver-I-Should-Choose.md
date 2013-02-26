@@ -9,7 +9,7 @@ Below you can find some technical details on the capturing drivers. Those inform
 * Support Linux 32-bit: **yes**
 * Support Linux 64-bit: **yes**
 * Support Linux 32-bit ARM armel: **yes**
-* Support Linux 32-bit ARM armhf: **no ** but you can build OpenIMAJGrabber.so yourself (check out,make it on pi), see [#28](https://github.com/sarxos/webcam-capture/issues/28) for details
+* Support Linux 32-bit ARM armhf: **no** but you can build OpenIMAJGrabber.so yourself (check out,make it on pi), see [#28](https://github.com/sarxos/webcam-capture/issues/28) for details
 * Support Mac OS: **yes**
 * Image acquisition speed:
   * Windows: **as fast as camera can serve**
