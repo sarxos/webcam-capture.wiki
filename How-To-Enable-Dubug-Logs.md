@@ -35,3 +35,8 @@ WebcamLogConfigurator.configure("logback.xml");
 18:03:46.619 [capture-1] INFO  com.github.sarxos.webcam.Webcam - Webcam driver has not been found, default one will be used!
 18:03:46.619 [webcam-discovery-service] DEBUG c.g.s.w.d.b.WebcamDefaultDriver - Searching devices
 ```
+5. If you are using default or OpenIMAJ capture driver and would like to see logs from native layer, then set ```OPENIMAJ_GRABBER_VERBOSE``` environment variable to any value, e.g.:
+```
+OPENIMAJ_GRABBER_VERBOSE=true
+```
+You can set environment in My Computer / Preferences / Advanced / Environment Variables
