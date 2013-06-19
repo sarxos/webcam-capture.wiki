@@ -14,7 +14,7 @@ However, if you do not use any specific logging mechanism, or you are using [Log
 			<Pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</Pattern>
 		</layout>
 	</appender>
-	<root level="trace">
+	<root level="debug">
 		<appender-ref ref="STDOUT" />
 	</root>
 </configuration>
