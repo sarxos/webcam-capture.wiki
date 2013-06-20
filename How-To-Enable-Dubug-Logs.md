@@ -39,4 +39,12 @@ WebcamLogConfigurator.configure("logback.xml");
 ```
 OPENIMAJ_GRABBER_VERBOSE=true
 ```
-You can set environment in My Computer / Preferences / Advanced / Environment Variables
+On Windows you can set environment in My Computer / Preferences / Advanced / Environment Variables. On Linux and Mac OS I'm sure you already know how to do that :D
+
+6. Run your application with additional argument passed to JVM:
+
+```
+java -Dwebcam.debug=true ...
+```
+
+In Eclipse / Netbeans and other IDEs you can set this argument in the application runtime configuration.
