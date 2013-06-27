@@ -1,6 +1,6 @@
 Welcome to the webcam-capture wiki!
 
-# Content
+## How To
 
 * [How To Build Webcam Capture Project](https://github.com/sarxos/webcam-capture/wiki/How-to-build)
 * [How To Use IP Camera Driver Behind The Proxy](https://github.com/sarxos/webcam-capture/wiki/Use-IP-Camera-Driver-Behind-Proxy)
@@ -8,3 +8,8 @@ Welcome to the webcam-capture wiki!
 * [How To Check Version History](https://github.com/sarxos/webcam-capture/wiki/How-To-Check-Version-History)
 * [Which Capturing Driver I Should Choose](https://github.com/sarxos/webcam-capture/wiki/Which-Capturing-Driver-I-Should-Choose)
 * [How To Translate Strings In WebcamPanel](https://github.com/sarxos/webcam-capture/wiki/How-To-Translate-Strings-In-WebcamPanel)
+
+## Credits
+
+The **_default capture driver_** has been build on top of code refined from [OpenIMAJ](http://www.openimaj.org/) framework maintained by  Jon Hare, Sina Samangooei and David Dupplaw from University of Southampton Electronics and Computer Science department.
+
