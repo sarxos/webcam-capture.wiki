@@ -8,6 +8,7 @@ Welcome to the webcam-capture wiki!
 * [How To Check Version History](https://github.com/sarxos/webcam-capture/wiki/How-To-Check-Version-History)
 * [Which Capturing Driver I Should Choose](https://github.com/sarxos/webcam-capture/wiki/Which-Capturing-Driver-I-Should-Choose)
 * [How To Translate Strings In WebcamPanel](https://github.com/sarxos/webcam-capture/wiki/How-To-Translate-Strings-In-WebcamPanel)
+* [How To Release Webcam Capture RC to Private Repo]()
 
 ## Credits
 
