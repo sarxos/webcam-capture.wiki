@@ -43,7 +43,7 @@ $ mvn clean deploy -P assembly
 It will take a while for Maven to upload everything. After all the atrifacts are deployed, you have to revert the version change and go back to SNAPSHOT. Do that by restoring POM files to the previous state:
 
 ```plain
-$ git checkout pom.xml webcam-captur*/pom.xml
+$ git reset --hard
 ```
 
 After everything is done, you will find released artifacts on the FTP server, and through the HTTP depending on the configuration you have:
