@@ -34,7 +34,7 @@ And replace ```${repo-id}``` with the ```my-ftp-repo``` from ```settings.xml``` 
 
 To perform deploy you first have to update the release version. Assume we will perform private first release candidate (also known as RC) for version 0.3.10 (it will be 0.3.10-RC1).
 
-```
+```plain
 $ cd webcam-capture
 $ mvn release:update-versions -DautoVersionSubmodules=true -DdevelopmentVersion=0.3.10-RC1
 $ mvn clean deploy -P assembly
@@ -42,13 +42,13 @@ $ mvn clean deploy -P assembly
 
 It will take a while for Maven to upload everything. After all the atrifacts are deployed, you have to revert the version change and go back to SNAPSHOT. Do that by restoring POM files to the previous state:
 
-```
+```plain
 $ git checkout pom.xml webcam-captur*/pom.xml
 ```
 
 After everything is done, you will find released artifacts on the FTP server, and through the HTTP depending on the configuration you have:
 
-```
+```plain
 ftp://ftp.my-domain.com/maven2
 http://www.my-domain.com/maven2
 ```
