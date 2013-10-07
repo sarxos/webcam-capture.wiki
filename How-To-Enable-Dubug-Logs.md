@@ -41,10 +41,12 @@ OPENIMAJ_GRABBER_VERBOSE=true
 ```
 On Windows you can set environment in My Computer / Preferences / Advanced / Environment Variables. On Linux and Mac OS I'm sure you already know how to do that :D
 
-6. Run your application with additional argument passed to JVM:
+6. Run your application with additional JVM argument passed to the ```java``` command:
 
-```
-java -Dwebcam.debug=true ...
-```
+ * ```-Dwebcam.debug=true```
+ * ```-Dbridj.veryVerbose=true```
+ * ```-Dbridj.quiet=false```
+ * ```-Dbridj.logCalls=true```
+ * ```-Dbridj.debug=true```
 
 In Eclipse / Netbeans and other IDEs you can set this argument in the application runtime configuration.
