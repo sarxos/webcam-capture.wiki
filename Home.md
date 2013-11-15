@@ -10,7 +10,12 @@ Welcome to the webcam-capture wiki!
 * [How To Translate Strings In WebcamPanel](https://github.com/sarxos/webcam-capture/wiki/How-To-Translate-Strings-In-WebcamPanel)
 * [How To Release Webcam Capture RC to Private Repo](https://github.com/sarxos/webcam-capture/wiki/How-To-Release-Webcam-Capture-RC-to-Private-Repo)
 
+## Known Problems
+
+* [[Not able to open more than 2 or more webcams at once]]
+
 ## Credits
 
 The **_default capture driver_** has been build on top of code refined from [OpenIMAJ](http://www.openimaj.org/) framework maintained by  Jon Hare, Sina Samangooei and David Dupplaw from University of Southampton Electronics and Computer Science department.
+
 
