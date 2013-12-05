@@ -50,3 +50,12 @@ On Windows you can set environment in My Computer / Preferences / Advanced / Env
  * ```-Dbridj.debug=true```
 
 In Eclipse / Netbeans and other IDEs you can set this argument in the application runtime configuration.
+
+From command line this should look like this:
+
+```plain
+C:\>set OPENIMAJ_GRABBER_VERBOSE=true
+C:\>java -cp [jars] -Dwebcam.debug=true -Dbridj.veryVerbose=true -Dbridj.quiet=false -Dbridj.logCalls=true -Dbridj.debug=true [class]
+```
+
+Where ```[jars]``` must be replaced with all the JARs to be included in the classpath, and ```[class]``` must be replaced with your application main class.
