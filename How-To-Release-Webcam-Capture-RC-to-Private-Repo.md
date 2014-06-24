@@ -36,19 +36,30 @@ To perform deploy you first have to update the release version. Assume we will p
 
 ```plain
 $ cd webcam-capture
-$ mvn release:update-versions -DautoVersionSubmodules=true -DdevelopmentVersion=0.3.10-RC1
+$ mvn versions:set -DnewVersion=0.3.10-RC1
 $ mvn clean deploy -P assembly
 ```
 
-It will take a while for Maven to upload everything. After all the atrifacts are deployed, you have to revert the version change and go back to SNAPSHOT. Do that by restoring POM files to the previous state:
+**NOTE!** The deployment will not succeed if there is a ```-SNAPSHOT``` string in the version name. In this case all the artifacts will be send to Sonatype Snapshot Repository.
+
+Please be patient since it will take a while for Maven to upload everything. After all the artifacts are deployed, you have to revert the version change and go back to SNAPSHOT. Do that by restoring POM files to the previous state:
 
 ```plain
 $ git reset --hard
 ```
 
-After everything is done, you will find released artifacts on the FTP server, and through the HTTP depending on the configuration you have:
+After everything is done, you will find released artifacts and respective POMs on the FTP server. Depending on the distribution management configuration one can download them through the FTP/HTTP:
 
 ```plain
 ftp://ftp.my-domain.com/maven2
 http://www.my-domain.com/maven2
 ```
+
+After deployment is done it's usually good to perform ```git tag``` to have better insight of what and when has been deployed.
+
+```plain
+$ git tag -a webcam-capture-parent-0.3.10-RC1 -m '1st Release Candidate for Webcam Capture v0.3.10'
+$ git push --tags
+```
+
+In case of Github repository one can also add release on repository [releases](https://github.com/sarxos/webcam-capture/releases) page.
