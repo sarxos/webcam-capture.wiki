@@ -9,7 +9,7 @@ Welcome to the webcam-capture wiki!
 * [Which Capturing Driver I Should Choose](https://github.com/sarxos/webcam-capture/wiki/Which-Capturing-Driver-I-Should-Choose)
 * [How To Translate Strings In WebcamPanel](https://github.com/sarxos/webcam-capture/wiki/How-To-Translate-Strings-In-WebcamPanel)
 * [How To Release Webcam Capture RC to Private Repo](https://github.com/sarxos/webcam-capture/wiki/How-To-Release-Webcam-Capture-RC-to-Private-Repo)
-* [How To Fix Error On Missing SignalHandler Class](https://github.com/sarxos/webcam-capture/wiki/How-To-Fix-Error-On-Missing-SignalHandler-Class)
+* [How To Fix Error On Missing SignalHandler Class](https://github.com/sarxos/webcam-capture/wiki/How-To-Fix-Missing-SignalHandler-Class-Error)
 
 
 ## Known Problems
