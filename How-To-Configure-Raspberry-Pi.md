@@ -1,12 +1,13 @@
 Depending on what capture driver you want to use, you need to have appropriate software installed on your Pi.
 
 ```plain
-sudo apt-get update
-sudo apt-get install vlc
-sudo apt-get install oracle-java7-jdk
+$ sudo apt-get update
+$ sudo apt-get install vlc
+$ sudo apt-get install oracle-java7-jdk
 ```
 
-still... error...
+
+
 
 ```plain
 pi@raspberrypi ~ $ ls -la
