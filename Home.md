@@ -11,6 +11,9 @@ Welcome to the webcam-capture wiki!
 * [How To Release Webcam Capture RC to Private Repo](https://github.com/sarxos/webcam-capture/wiki/How-To-Release-Webcam-Capture-RC-to-Private-Repo)
 * [How To Fix Missing SignalHandler Class Error](https://github.com/sarxos/webcam-capture/wiki/How-To-Fix-Missing-SignalHandler-Class-Error)
 
+## Help me
+
+[[java.lang.ClassNotFoundException: org.slf4j.LoggerFactory]]
 
 ## Known Problems
 
