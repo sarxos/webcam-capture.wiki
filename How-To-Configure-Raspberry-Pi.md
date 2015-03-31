@@ -35,7 +35,9 @@ public static void main(String[] args) {
 
 Now you can freely to use Webcam Capture API on your RasPi.
 
-## Work Classic UVC camera (Not the RasPi Camera Module)
+## Work With Classic UVC Camera
+
+_(Not the RasPi Camera Module)_
 
 It's enough to replace default capture driver with the [webcam-capture-driver-v4l4j](https://github.com/sarxos/webcam-capture/tree/master/webcam-capture-drivers/driver-v4l4j) which is best suited to work with RasPi. No additional configuration is required. Please note that some camera devices has energy consumption higher than your RasPi can handle. In this case camera device may not work properly or even refuse to boot.
 
@@ -47,7 +49,7 @@ static {
 }
 
 public static void main(String[] args) {
-    JFrame frame = new JFrame("Hello From RasPi Camera Module");
+    JFrame frame = new JFrame("Hello From UVC Camera");
     frame.add(new WebcamPanel(Webcam.getDefault()));
     frame.pack();
     frame.setVisible(true);
