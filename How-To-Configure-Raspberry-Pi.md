@@ -1,4 +1,5 @@
-Work with the Raspbbery Pi camera module:
+
+## Work With RasPi Camera Module
 
 Connect your camera module and configure in accordance to the instruction provided in the Raspberry Pi Documentation (enable it in ```raspi-config```).
 
@@ -12,10 +13,52 @@ Please note that above will create video file only once. To make it permanent yo
 
 More details on kernel camera module can be found [here](http://www.raspberrypi.org/forums/viewtopic.php?t=62364).
 
+After the ```modprobe``` is done (may require RasPi restart) you will need to replace default capture driver with the [webcam-capture-driver-v4l4j](https://github.com/sarxos/webcam-capture/tree/master/webcam-capture-drivers/driver-v4l4j) which is best suited to work with RasPi.
+
+The webcam-capture-driver-v4l4j JAR can be found [here](https://oss.sonatype.org/content/repositories/snapshots/com/github/sarxos/webcam-capture-driver-v4l4j/0.3.11-SNAPSHOT).
+
+Example Java code:
+
+```java
+static {
+    Webcam.setDriver(new V4l4jDriver()); // this is important
+}
+
+public static void main(String[] args) {
+    JFrame frame = new JFrame("Hello From RasPi Camera Module");
+    frame.add(new WebcamPanel(Webcam.getDefault()));
+    frame.pack();
+    frame.setVisible(true);
+    frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+}
+```
+
 Now you can freely to use Webcam Capture API on your RasPi.
 
+## Work Classic UVC camera (Not the RasPi Camera Module)
 
-## How To Use with VLC
+It's enough to replace default capture driver with the [webcam-capture-driver-v4l4j](https://github.com/sarxos/webcam-capture/tree/master/webcam-capture-drivers/driver-v4l4j) which is best suited to work with RasPi. No additional configuration is required. Please note that some camera devices has energy consumption higher than your RasPi can handle. In this case camera device may not work properly or even refuse to boot.
+
+From the Java code perspective, there is no difference if the camera is UVC or RasPi Camera Module:
+
+```java
+static {
+    Webcam.setDriver(new V4l4jDriver()); // this is important
+}
+
+public static void main(String[] args) {
+    JFrame frame = new JFrame("Hello From RasPi Camera Module");
+    frame.add(new WebcamPanel(Webcam.getDefault()));
+    frame.pack();
+    frame.setVisible(true);
+    frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+}
+```
+
+
+
+
+## Work With VLC Capture Driver
 
 Depending on what capture driver you want to use, you need to have appropriate software installed on your Pi.
 
