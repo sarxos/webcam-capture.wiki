@@ -15,7 +15,7 @@ More details on kernel camera module can be found [here](http://www.raspberrypi.
 
 After the ```modprobe``` is done (may require RasPi restart) you will need to replace default capture driver with the [webcam-capture-driver-v4l4j](https://github.com/sarxos/webcam-capture/tree/master/webcam-capture-drivers/driver-v4l4j) which is best suited to work with RasPi.
 
-The following JARs are required:
+The following JARs are **required**:
 * The webcam-capture-driver-v4l4j JAR can be found [here](https://oss.sonatype.org/content/repositories/snapshots/com/github/sarxos/webcam-capture-driver-v4l4j/0.3.11-SNAPSHOT), and
 * The V4L4J JAR itself which can be found [here](http://search.maven.org/#artifactdetails|com.github.sarxos|v4l4j|0.9.1-r507|jar) (the project and source code is available [here](https://github.com/sarxos/v4l4j)).
 
