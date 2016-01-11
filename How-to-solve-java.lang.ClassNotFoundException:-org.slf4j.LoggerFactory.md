@@ -1,0 +1,1 @@
+Hey, try adding the slf4j jar file to your library. if you have that added and it still does not work, try finding the log4j jar file somewhere on the net. I use that and it works. 
