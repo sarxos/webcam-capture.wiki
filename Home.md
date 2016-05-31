@@ -19,6 +19,7 @@ Welcome to the webcam-capture wiki!
 ## Known Problems
 
 * [[Not able to open more than 2 or more webcams at once]]
+* [[Wrong JPEG library version: library is 80, caller expects 70]]
 
 ## Credits
 
