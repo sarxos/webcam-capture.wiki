@@ -11,6 +11,7 @@ Welcome to the webcam-capture wiki!
 * [How To Translate Strings In WebcamPanel](https://github.com/sarxos/webcam-capture/wiki/How-To-Translate-Strings-In-WebcamPanel)
 * [How To Release Webcam Capture RC to Private Repo](https://github.com/sarxos/webcam-capture/wiki/How-To-Release-Webcam-Capture-RC-to-Private-Repo)
 * [How To Fix Missing SignalHandler Class Error](https://github.com/sarxos/webcam-capture/wiki/How-To-Fix-Missing-SignalHandler-Class-Error)
+* [How To Get IP Camera URL](https://github.com/sarxos/webcam-capture/wiki/How-To-Get-IP-Camera-URL)
 
 ## Help Me, I Don't Know What To Do!
 
