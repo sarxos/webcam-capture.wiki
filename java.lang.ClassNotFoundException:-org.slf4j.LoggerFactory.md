@@ -1,4 +1,4 @@
-You get this error because you forget to add required JARs into the application classpath (sidenote: this is happening when you do not use [Maven](http://maven.apache.org/)).
+You get this error because you forgot to add required JARs into the application classpath (sidenote: this is happening when you do not use [Maven](http://maven.apache.org/) or [Gradle](https://gradle.org/) and try to manage your JARs manually).
 
 ---
 
