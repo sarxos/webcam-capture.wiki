@@ -6,7 +6,7 @@ Add setting for server:
 <server>
   <id>webcam-capture-site</id>
   <username>ftp-user</username>
-  <password>ftp-passwd/password>
+  <password>ftp-passwd</password>
 </server>
 ```
 
