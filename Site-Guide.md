@@ -1,6 +1,6 @@
 This page describes how to build and deploy Maven site to Webcam Capture page.
 
-Add setting for server:
+Add setting for server in ```~/.m2/settings.xml```:
 
 ```xml
 <server>
