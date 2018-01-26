@@ -42,5 +42,5 @@ Just for my memory - to generate log for each release (replace _version-tag_ wit
 ```plain
 $ git log \
   [version-tag]..[version-tag] --first-parent \
-  --pretty=format:"* [%h](https://github.com/sarxos/webcam-capture/commit/%h) by %an at %ad - %s"
+  --pretty=format:'* [`%h`](https://github.com/sarxos/webcam-capture/commit/%h) | %s'
 ```
