@@ -132,3 +132,26 @@ And distribute updated key to keyserver:
 ```
 gpg --keyserver hkp://pool.sks-keyservers.net --send-keys ABABABABABABABAB
 ```
+
+# Export GPG Keys
+
+Export private key:
+
+```
+gpg -a --export-secret-keys ABABABABABABABAB > file.name.gpg
+```
+
+Where:
+* `-a` option is to save it in BASE64-encoded form.
+
+Export public key:
+
+```
+gpg -a --export ABABABABABABABAB > file.name.asc
+```
+
+# Import GPG Keys
+
+```
+gpg --import file.name.gpg
+```
