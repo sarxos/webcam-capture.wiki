@@ -25,7 +25,7 @@ ssb   xxxG/CDCDCDCDCDCDCDCD 2012-07-10
 Send example from above to the keyserver:
 
 ```
-gpg --keyserver hkp://pool.sks-keyservers.net --send-keys ABABABABABABABAB
+gpg --keyserver keyserver.ubuntu.com --send-keys ABABABABABABABAB
 ```
 
 Note:
@@ -100,7 +100,7 @@ gpg> save
 And finally distribute updated key to the keyserver:
 
 ```
-gpg --keyserver hkp://pool.sks-keyservers.net --send-keys ABABABABABABABAB
+gpg --keyserver keyserver.ubuntu.com --send-keys ABABABABABABABAB
 ```
 
 # Revoke Old Uid
@@ -130,7 +130,7 @@ gpg> save
 And distribute updated key to keyserver:
 
 ```
-gpg --keyserver hkp://pool.sks-keyservers.net --send-keys ABABABABABABABAB
+gpg --keyserver keyserver.ubuntu.com --send-keys ABABABABABABABAB
 ```
 
 # Export GPG Keys
